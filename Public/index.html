@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progree Mini Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Progree Mini Store</h1>
+    <div id="userStatus">Not logged in</div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>1. Account (JWT Login)</h2>
+      <div id="authSection" class="auth-box">
+        <input type="email" id="emailInput" placeholder="Email (e.g. test@mail.com)">
+        <input type="password" id="passwordInput" placeholder="Password (min 4 chars)">
+        <div class="btn-row">
+          <button id="registerBtn" class="btn-secondary">Register</button>
+          <button id="loginBtn" class="btn-primary">Login</button>
+        </div>
+        <p id="authMsg" class="msg"></p>
+      </div>
+      <button id="logoutBtn" class="btn-danger hidden">Logout</button>
+    </section>
+
+    <section class="panel">
+      <h2>2. Products</h2>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="panel">
+      <h2>3. Shopping Cart & Sandbox Checkout</h2>
+      <ul id="cartList" class="cart-list"></ul>
+      <p class="total-line">Total: $<span id="cartTotal">0.00</span></p>
+
+      <div class="checkout-box">
+        <label for="cardInput">Test Card Number (Sandbox)</label>
+        <input type="text" id="cardInput" value="4242 4242 4242 4242">
+        <button id="checkoutBtn" class="btn-primary">Pay & Checkout</button>
+        <p id="checkoutMsg" class="msg"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
